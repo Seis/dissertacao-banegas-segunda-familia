@@ -1,0 +1,24 @@
+membros verificados (5 <= m <= 300): 14849; profundidade = floor(n/3c)+3 em 14456 (97.4%)
+
+Grau 19:
+  f_{17,1} irredutivel? False
+  f_{15,2} irredutivel? False
+  f_{13,3} irredutivel? True
+  f_{11,4} irredutivel? False
+  f_{9,5} irredutivel? False
+  f_{7,6} irredutivel? False
+  f_13,3: dXOR=80 alg1=51 prof=4 CX=51
+  p=x^19+x^5+x^2+x+1: irred=True dXOR=85 CX=65
+  D=0x0AE46F48FA  R=0x7426C  palavras=0x7426C
+
+Grau 16: f_6,5: irred=True dXOR=54 alg1=40 CX=44
+
+Graus NIST:
+  m=163 b=71 c=46 irred=True dXOR=649 alg1=440 prof=4 baixa_prof: portas=440 prof=4
+  m=233 b=83 c=75 irred=True dXOR=866 alg1=621 prof=4 baixa_prof: portas=621 prof=4
+  m=233 b=201 c=16 irred=True dXOR=1687 alg1=680 prof=7 baixa_prof: portas=856 prof=6
+  m=409 b=179 c=115 irred=True dXOR=1642 alg1=1109 prof=4 baixa_prof: portas=1109 prof=4
+  m=409 b=265 c=72 irred=True dXOR=1823 alg1=1152 prof=4 baixa_prof: portas=1152 prof=4
+  m=571 b=207 c=182 irred=True dXOR=2145 alg1=1528 prof=4 baixa_prof: portas=1528 prof=4
+  m=571 b=359 c=106 irred=True dXOR=2531 alg1=1604 prof=4 baixa_prof: portas=1604 prof=4
+  m=571 b=527 c=22 irred=True dXOR=6297 alg1=1688 prof=11 baixa_prof: portas=2474 prof=7

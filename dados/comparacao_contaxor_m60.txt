@@ -1,0 +1,6 @@
+m<= 60: CX<forma fechada: 0; iguais: 284; CX>forma fechada: 233
+b<2c com diferenca exata 2c-b: {True: 127}
+('2c<=b<6c', '=') 187
+('b<2c', 'CX>') 127
+('b>=6c', '=') 97
+('b>=6c', 'CX>') 106

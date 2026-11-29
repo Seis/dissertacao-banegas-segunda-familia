@@ -1,0 +1,13 @@
+Karatsuba verificado simbolicamente para 2 <= m <= 25 e m = 32.
+
+Grau 19, f_13,3:
+  escolar                AND= 361 XOR prod= 324 prof prod=TA+5TX  | mult XOR=375 prof=TA+9TX
+  Karatsuba 1 nivel      AND= 281 XOR prod= 298 prof prod=TA+7TX  | mult XOR=349 prof=TA+11TX
+  Karatsuba 2 niveis     AND= 216 XOR prod= 313 prof prod=TA+8TX  | mult XOR=364 prof=TA+12TX
+  Karatsuba recursivo    AND= 145 XOR prod= 616 prof prod=TA+13TX  | mult XOR=667 prof=TA+16TX
+
+Graus 163 e 571 (contagem por formula, melhor limiar):
+  m=163 f_71,46    limiar=11 AND=8772 XOR prod=12337  total=12777   (escolar: AND=26569 XOR=26244 total=26684)
+  m=163 NIST       limiar=11 AND=8772 XOR prod=12337  total=12908   (escolar: AND=26569 XOR=26244 total=26815)
+  m=571 f_207,182  limiar=9 AND=58862 XOR prod=92695  total=94223   (escolar: AND=326041 XOR=324900 total=326428)
+  m=571 NIST       limiar=9 AND=58862 XOR prod=92695  total=94698   (escolar: AND=326041 XOR=324900 total=326903)

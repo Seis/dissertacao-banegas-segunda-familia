@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Se usar estes programas, cite a dissertação."
+title: "Redução modular em forma fechada para a segunda família de pentanômios de Banegas: códigos e dados"
+authors:
+  - family-names: Tomaszewski
+    given-names: Marcos
+license: MIT
